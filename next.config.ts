@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
         hostname: '**', // This wildcard allows all hostnames
       },
     ],
+    unoptimized: true,
   },
 };
 
